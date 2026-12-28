@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Goobye Vivien
-picture: /assets/img/posts/20261215_GoodbyeVivien_small.png
+picture: /assets/img/posts/20261215_GoobyeVivien_small.png
 published: true
 ---
 
