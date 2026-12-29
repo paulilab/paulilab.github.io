@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Welcome to our new PostDoc Eva
-picture: /assets/img/posts/20261101_Eva.png
+picture: /assets/img/posts/20261101_EvaGarcia_cropped.jpg
 published: true
 ---
 
