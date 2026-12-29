@@ -1,7 +1,7 @@
 ---
 first_name: Eva
 last_name: Garcia Moro
-img: /assets/img/people/EvaGarciaMoro_round.png
+img: /assets/img/people/EvaGarciaMoro_round2.png
 email: first.middlelast@imp.ac.at
 country: Spain/UK
 member_from: November 2026
